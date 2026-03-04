@@ -1,0 +1,13 @@
+*.bin
+obj/
+*.layout
+*.depend
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.out
+vc*.pdb
+.vscode/
+Thumbs.db
+.DS_Store
